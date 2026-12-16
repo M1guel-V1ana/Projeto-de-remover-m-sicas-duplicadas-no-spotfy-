@@ -1,6 +1,16 @@
+# Credenciais e tokens
 .env
+.cache
+.cache-*
+
+# Ambientes virtuais
 .venv/
 venv/
+
+# Arquivos temporários do Python
 __pycache__/
 *.pyc
-.cache/
+
+# Arquivos gerados pelo projeto
+playlist_limpa.json
+relatorio_duplicatas.json
