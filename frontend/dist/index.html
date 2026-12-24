@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="mixfy-mode" content="demo">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b090e"><meta name="description" content="Combine seus artistas favoritos e crie mixes do seu jeito.">
+<title>MixFy — Playlists para o Spotify</title><link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <a href="#inicio" class="brand" aria-label="MixFy — Início"><img src="assets/logo.webp" alt="MixFy"></a>
+  <nav id="navigation" aria-label="Menu principal"></nav>
+  <div class="side-note" id="mode"></div>
+</aside>
+<main class="main">
+<header class="topbar">
+  <button class="icon-btn mobile-menu" data-action="menu" aria-label="Abrir menu" data-icon="menu"></button>
+  <div class="search-box"><span data-icon="search"></span><input id="search" aria-label="Buscar por artistas, músicas ou playlists" placeholder="Buscar por artistas, músicas ou playlists..." autocomplete="off" type="search"><button class="icon-btn clear-search" data-action="clear-search" aria-label="Limpar busca" data-icon="close" hidden></button></div>
+  <button id="spotify" data-act="connect"></button>
+</header>
+<div id="content" tabindex="-1"></div>
+</main>
+</div>
+<div id="overlay" class="overlay" hidden></div>
+<div id="modal" aria-labelledby="dialog-title" class="modal" role="dialog" aria-modal="true" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body></html>
